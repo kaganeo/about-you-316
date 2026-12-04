@@ -3,63 +3,63 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ada Yang Masih Ingat</title>
+<title>Untukmu.</title>
 <style>
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{background:#FFFBF5;color:#3E2F2A;font-family:Georgia,serif;line-height:1.8}
-  .wrap{max-width:680px;margin:auto;padding:48px 24px 80px}
-  .small{letter-spacing:3px;font-size:11px;text-transform:uppercase;color:#A67C5A;text-align:center}
-  h1{font-size:38px;line-height:1.25;text-align:center;margin:18px 0 14px;font-weight:400}
-  h1 i{font-family:Georgia;font-style:italic;color:#B08968}
-  .sub{text-align:center;color:#7A6A62;font-size:15px;max-width:520px;margin:0 auto}
-  .line{width:40px;height:1px;background:#D6BFA8;margin:36px auto}
-  .card{background:#FFF3E8;border:1px solid #F0DDC8;border-radius:20px;padding:28px 24px;margin:28px 0}
-  .card h2{font-size:20px;margin-bottom:10px;font-weight:400}
-  .card p{font-size:15px;color:#5D4E46}
-  .quote{font-style:italic;font-size:22px;text-align:center;line-height:1.6;margin:40px 0;color:#4A3A32}
-  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
-  .box{background:#fff;border:1px solid #F0DDC8;border-radius:14px;padding:18px;text-align:center}
-  .box b{font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#A67C5A}
-  .box p{font-size:13px;margin-top:6px;color:#6B5A50}
-  .footer{text-align:center;margin-top:50px;font-size:13px;color:#9A8A80;line-height:2}
-  .btn{display:inline-block;margin-top:14px;background:#3E2F2A;color:#FFFBF5;padding:12px 26px;border-radius:100px;text-decoration:none;font-size:14px}
-  @media(max-width:480px){h1{font-size:30px}.grid{grid-template-columns:1fr}}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#1A0F14;color:#F5E6E8;font-family:Georgia,serif;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+.wrap{max-width:560px;width:100%;text-align:center}
+.top{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:#D8A7B1;margin-bottom:10px}
+h1{font-size:30px;line-height:1.4;font-weight:400}
+h1 i{color:#F2C5CE;font-style:italic}
+.sub{font-size:14px;color:#C9A8B0;margin:14px auto 28px;line-height:1.7;max-width:440px}
+.envelope{width:300px;height:200px;background:#8E3B50;margin:0 auto;position:relative;cursor:pointer;border-radius:10px;box-shadow:0 20px 45px rgba(0,0,0,.5);transition:.3s}
+.envelope:active{transform:scale(.97)}
+.flap{position:absolute;top:0;left:0;width:100%;height:110px;background:#5C1A2E;clip-path:polygon(0 0,100% 0,50% 100%);border-radius:10px 10px 0 0;transform-origin:top;transition:.6s;z-index:3}
+.envelope.open .flap{transform:rotateX(180deg);z-index:1}
+.body-env{position:absolute;bottom:0;width:100%;height:100%;background:#F2C5CE;border-radius:10px;z-index:2;display:flex;align-items:center;justify-content:center}
+.seal{width:58px;height:58px;background:#FFF5F7;border:3px solid #5C1A2E;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;z-index:4;position:relative}
+.hint{margin-top:16px;font-size:13px;color:#F2C5CE;animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.4}}
+.letter{display:none;background:#FFF8F9;color:#2A1A1E;border-radius:20px;padding:32px 26px;text-align:left;box-shadow:0 20px 50px rgba(0,0,0,.4);margin-top:10px;animation:muncul .6s}
+@keyframes muncul{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.letter.show{display:block}
+.letter .quote{font-size:19px;line-height:1.7;font-style:italic;color:#5C1A2E;text-align:center;margin-bottom:22px}
+.letter p{font-size:15px;line-height:1.95;margin-bottom:14px;text-align:justify}
+.letter .ttd{margin-top:22px;text-align:right;font-style:italic;color:#8E3B50}
+.back{margin-top:16px;background:none;border:none;color:#F2C5CE;font-size:13px;text-decoration:underline;cursor:pointer}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="small">Sebuah Arsip Kecil • Tanpa Nama</div>
-  <h1>Ada karya yang<br><i>tidak pernah benar-benar hilang.</i></h1>
-  <p class="sub">Web ini bukan dibuat untuk seseorang. Web ini dibuat karena ada satu karya yang sampai sekarang masih diingat, meski pembuatnya mungkin sudah lupa pernah membuatnya.</p>
-
-  <div class="line"></div>
-
-  <div class="card">
-    <h2>Untuk pemilik karya ini,</h2>
-    <p>Kamu mungkin tidak sadar. Tapi ada orang yang pernah melihat karyamu, lalu tidak bisa melupakannya begitu saja.</p>
-    <p style="margin-top:12px">Bukan karena karyanya sempurna. Tapi karena ada perasaan di dalamnya yang terasa jujur.</p>
-  </div>
-
-  <p class="quote">"Kadang, karya yang paling berkesan<br>adalah karya yang pembuatnya<br>anggap biasa saja."</p>
-
-  <div class="grid">
-    <div class="box"><b>Kenapa Diingat?</b><p>Karena terasa beda dari yang lain. Ada ceritanya.</p></div>
-    <div class="box"><b>Kenapa Dibuat Web Ini?</b><p>Supaya karya itu tidak hilang begitu saja ditelan waktu.</p></div>
-    <div class="box"><b>Siapa Yang Buat?</b><p>Seseorang yang kebetulan masih ingat.</p></div>
-    <div class="box"><b>Untuk Siapa?</b><p>Untuk siapa pun yang merasa ini tentang dirinya.</p></div>
-  </div>
-
-  <div class="card" style="text-align:center">
-    <h2>Kalau kamu yang merasa ini karyamu...</h2>
-    <p>Berarti kamu berhasil. Kamu pernah membuat sesuatu yang tinggal di kepala orang lain, jauh lebih lama dari yang kamu kira.</p>
-    <p style="margin-top:14px;font-style:italic">Terima kasih sudah pernah membuatnya.</p>
-  </div>
-
-  <div class="footer">
-    Dibuat diam-diam.<br>
-    Tanpa nama, tanpa perlu tahu siapa.<br>
-    <span style="color:#C4B5A9">— 2026</span>
-  </div>
+<div class="top">Ada Sesuatu Untukmu</div>
+<h1>Melalui dirimu, aku belajar<br><i>bahwa cinta bukan sekadar rasa.</i></h1>
+<p class="sub">Ada surat yang tidak pernah sampai. Sampai hari ini. Pencet amplop di bawah ini.</p>
+<div class="envelope" id="env" onclick="buka()">
+<div class="flap"></div>
+<div class="body-env"><div class="seal">❤️</div></div>
 </div>
+<div class="hint" id="hint">👆 Pencet amplopnya</div>
+
+<div class="letter" id="surat">
+<div class="quote">“Melalui dirimu, aku belajar bahwa cinta bukan sekadar rasa, tapi ruang yang ingin ku pahami”</div>
+<p>Kepadamu, aku jatuh cinta bukan karena keindahan yang tampak, tetapi karena kedalaman yang tak pernah selesai ku gapai. Ada sesuatu dalam caramu menatap dunia yang membuatku ingin berhenti sejenak lalu memperhatikan segala detail yang membentukmu. Semakin dekat aku denganmu, semakin kusadari bahwa duniamu bukan sekadar tempat untuk singgah, ia adalah ruang sunyi yang penuh makna, penuh lapisan yang menuntut ketekunan untuk dipahami. Dan entah sejak kapan, ingin menjadi seseorang yang mampu menafsirkan setiap diam dalam gerakmu.</p>
+<p>Kebingungan yang membelit dan melumpuhkan logika semata terjadi akibat riuhnya pikiranku yang selalu mengulang momen akan butiran gula yang ada pada kerutan senyummu keindahan bak fantasi saat dengan lembut gelombang suara yang dapat membuat otakku hanya terfokus dan menunggu bait kata apa yang akan keluar dari mulutmu, keindahan struktur yang tercipta alami mengepal menjadi satu kesatuan yaitu engkau wahai pujaan hatiku, terkadang orang beranggapan hanya laki-laki yang dapat mengeluarkan sair sair lembut akan keindahan wanitanya, namun aku akan berperan sebagai wanita yang menggores kertas dengan pena yang apabila dideskripsikan dirimu aku tak perlu memikirkan lama, karena keindahanmu secara alami terlukis dalam setiap tulisanku.</p>
+<div class="ttd">— Untukmu.</div>
+<button class="back" style="color:#8E3B50" onclick="tutup()">Tutup lagi ↑</button>
+</div>
+</div>
+<script>
+function buka(){
+document.getElementById('env').classList.add('open');
+document.getElementById('hint').style.display='none';
+setTimeout(()=>{document.getElementById('surat').classList.add('show');document.getElementById('env').style.display='none'},500);
+}
+function tutup(){
+document.getElementById('surat').classList.remove('show');
+document.getElementById('env').style.display='block';
+document.getElementById('env').classList.remove('open');
+document.getElementById('hint').style.display='block';
+}
+</script>
 </body>
 </html>
