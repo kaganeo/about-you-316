@@ -26,7 +26,7 @@ small{display:block;text-align:center;margin-top:8px;color:#b76e7e}
 <body>
 <div class="hearts" id="hearts"></div>
 <div class="top">ADA SESUATU UNTUKMU</div>
-<h1>Melalui dirimu, aku belajar bahwa cinta bukan sekadar rasa, tapi ruang yang ingin ku pahami</h1>
+<h1>About You, 316</h1>
 <div class="envelope" id="env" onclick="buka()">
 <div class="flap"></div><div class="body-env"></div><div class="seal">🤍</div>
 </div>
@@ -39,6 +39,6 @@ small{display:block;text-align:center;margin-top:8px;color:#b76e7e}
 <script>
 let h=document.getElementById('hearts');
 for(let i=0;i<18;i++){let s=document.createElement('span');s.innerHTML=['🤍','💗','✨','🌸'][i%4];s.style.left=Math.random()*100+'%';s.style.fontSize=(14+Math.random()*18)+'px';s.style.animationDuration=(5+Math.random()*5)+'s';s.style.animationDelay=(Math.random()*5)+'s';h.appendChild(s)}
-function buka(){document.getElementById('env').classList.add('open');setTimeout(()=>{document.getElementById('letter').classList.add('show');document.getElementById('letter').scrollIntoView({behavior:'smooth'})},600)}
+function buka(){let e=document.getElementById('env'),l=document.getElementById('letter');if(e.classList.contains('open')){e.classList.remove('open');l.classList.remove('show')}else{e.classList.add('open');setTimeout(()=>{l.classList.add('show');l.scrollIntoView({behavior:'smooth'})},600)}}
 </script>
 </body></html>
