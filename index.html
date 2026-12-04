@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About You, 316. — Untuk Qiesha</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0a0a;color:#f5f5f5;font-family:Georgia,serif}
+.cover{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px}
+.cover small{letter-spacing:5px;text-transform:uppercase;opacity:.6;font-size:11px}
+.cover h1{font-size:clamp(44px,11vw,96px);font-weight:400;line-height:.95;margin:18px 0 10px}
+.cover p{opacity:.7;max-width:520px;line-height:1.6;font-style:italic}
+button{background:#f5f5f5;color:#0a0a0a;border:0;padding:14px 28px;border-radius:999px;font-family:Georgia,serif;font-size:16px;cursor:pointer;margin-top:28px}
+button.ghost{background:transparent;color:#f5f5f5;border:1px solid #444}
+.wrap{max-width:680px;margin:0 auto;padding:20px 22px 80px;display:none}
+.wrap.show{display:block}
+.prolog{text-align:center;padding:50px 0 20px;font-style:italic;opacity:.85;line-height:1.8}
+.paragraf{font-size:18px;line-height:1.95;margin:34px 0;opacity:0;transform:translateY(20px);transition:1s}
+.paragraf.show{opacity:1;transform:none}
+.catatan{border-left:2px solid #555;padding-left:16px;font-size:14px;opacity:.65;font-style:italic;margin:-10px 0 34px}
+.music{position:fixed;bottom:16px;right:16px;background:#1a1a1a;border:1px solid #333;padding:10px 14px;border-radius:999px;font-size:13px}
+.music a{color:#fff;text-decoration:none}
+.akhir{text-align:center;margin-top:90px;padding:50px 20px;border-top:1px solid #222}
+.akhir h2{font-size:42px;font-weight:400}
+.arti{display:none;margin:22px auto;max-width:520px;line-height:1.9;font-style:italic;opacity:.9}
+.arti.show{display:block}
+footer{text-align:center;padding:0 20px 60px;opacity:.5;font-size:13px;line-height:1.7}
+</style>
+</head>
+<body>
+<div class="cover" id="cover">
+<small>Sebuah Prosa Liris</small>
+<h1>About You,<br>316.</h1>
+<p>“Melalui dirimu, aku belajar bahwa cinta bukan sekadar rasa, tapi ruang yang ingin ku pahami.”</p>
+<button onclick="buka()">Buka Surat ✉️</button>
+<p style="font-size:12px;margin-top:18px;opacity:.45">Untuk Qiesha — biar karya ini ga mati.</p>
+</div>
+<div class="wrap" id="wrap">
+<div class="prolog">Karya ini ditulis bukan untuk selesai.<br>Ia ditulis untuk <b>dipahami, pelan-pelan.</b></div>
+
+<p class="paragraf">Kepadamu, aku jatuh cinta bukan karena keindahan yang tampak, tetapi karena kedalaman yang tak pernah selesai ku gapai. Ada sesuatu dalam caramu menatap dunia yang membuatku ingin berhenti sejenak lalu memperhatikan segala detail yang membentukmu.</p>
+
+<p class="paragraf">Semakin dekat aku denganmu, semakin kusadari bahwa duniamu bukan sekadar tempat untuk singgah, ia adalah ruang sunyi yang penuh makna, penuh lapisan yang menuntut ketekunan untuk dipahami. Dan entah sejak kapan, ingin menjadi seseorang yang mampu menafsirkan setiap diam dalam gerakmu.</p>
+<div class="catatan">— diam itu yang paling susah dijelasin.</div>
+
+<p class="paragraf">Kebingungan yang membelit dan melumpuhkan logika semata terjadi akibat riuhnya pikiranku yang selalu mengulang momen akan butiran gula yang ada pada kerutan senyummu keindahan bak fantasi saat dengan lembut gelombang suara yang dapat membuat otakku hanya terfokus dan menunggu bait kata apa yang akan keluar dari mulutmu, keindahan struktur yang tercipta alami mengepal menjadi satu kesatuan yaitu engkau wahai pujaan hatiku, terkadang orang beranggapan hanya laki-laki yang dapat mengeluarkan sair sair lembut akan keindahan wanitanya, namun aku akan berperan sebagai wanita yang menggores kertas dengan pena yang apabila dideskripsikan dirimu aku tak perlu memikirkan lama, karena keindahanmu secara alami terlukis dalam setiap tulisanku.</p>
+<div class="catatan">— dan ini bagian yang paling jujur.</div>
+
+<div class="akhir">
+<small style="letter-spacing:4px;opacity:.6">AKHIR SURAT</small>
+<h2>316.</h2>
+<button class="ghost" onclick="tampilArti()">Apa arti 316?</button>
+<div class="arti" id="arti">
+<b>3</b> kata yang ga pernah selesai,<br>
+<b>1</b> nama yang selalu jadi alasannya,<br>
+<b>6</b> huruf yang ga bisa gue ganti dengan nama lain.<br><br>
+<b>Qiesha.</b><br>
+3 kata, 1 nama, 6 huruf.<br>
+Itu aja udah cukup buat jadi satu karya.
+</div>
+</div>
+</div>
+<div class="music">🎧 <a href="https://open.spotify.com/search/About%20You%20The%201975" target="_blank">Play: About You — The 1975</a></div>
+<footer>About You, 316. — Ditulis untuk dipahami,<br>bukan untuk selesai.</footer>
+<script>
+function buka(){document.getElementById('cover').style.display='none';let w=document.getElementById('wrap');w.classList.add('show');window.scrollTo(0,0);let ps=document.querySelectorAll('.paragraf');ps.forEach((p,i)=>{setTimeout(()=>p.classList.add('show'),i*700);});}
+function tampilArti(){document.getElementById('arti').classList.add('show');window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'});}
+</script>
+</body>
+</html>
